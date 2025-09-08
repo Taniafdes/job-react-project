@@ -1,0 +1,21 @@
+.social {
+padding: 15px; 
+background-color: #fff;
+margin-top: 40px;
+}
+.media {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.eachIcon {
+    border: 1px solid #231f1f;
+    border-radius: 40px;
+    height: 37px;
+    width: 37px;
+    font-size: 21px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}

@@ -1,0 +1,55 @@
+.display {
+    margin: 30px;
+}
+
+.subItems {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 18px 0px;
+}
+
+.sub_buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+.desc {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.desc h5 {
+    font-weight: bold;
+}
+
+.apply_button {
+    border-radius: 40px;
+    height: 38px;
+    width: 80px;
+    color: #59a2cd;
+    font-weight: bold;
+    border: 1px solid #59a2cd;
+}
+.view_button {
+    border-radius: 40px;
+    height: 38px;
+    color: #5b6063;
+    border: none;
+    font-weight: bold;
+}
+.noJobs {
+    text-align: center;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.spinner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px; 
+}
